@@ -299,6 +299,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -311,7 +314,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -353,21 +356,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -378,6 +366,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/mcp360-lifecycle.yml:
@@ -664,117 +655,231 @@ artifacts:
   openapi/mcp360-youtube-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/mcp360-amazon-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-amazon-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-apple-appstore-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-apple-appstore-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-baidu-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-baidu-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-bing-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-bing-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-cryptocurrency-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-cryptocurrency-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-currency-converter-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-currency-converter-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-dns-lookup-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-dns-lookup-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-duckduckgo-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-duckduckgo-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-ebay-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-ebay-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-email-verification-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-email-verification-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-flights-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-flights-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-forums-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-forums-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-hotels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-hotels-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-images-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-images-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-jobs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-jobs-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-maps-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-maps-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-news-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-news-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-play-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-play-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-rank-tracking-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-rank-tracking-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-scholar-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-scholar-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-shopping-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-shopping-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-google-trends-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-google-trends-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-imginny-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-imginny-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-ip-info-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-ip-info-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-keyword-research-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-keyword-research-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-llm-prompt-tracker-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-llm-prompt-tracker-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-mcp360-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-mcp360-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-naver-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-naver-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-onpage-seo-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-onpage-seo-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-url-lookup-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-url-lookup-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-walmart-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-walmart-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-weather-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-weather-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-web-scraping-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-web-scraping-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-whois-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-whois-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-yahoo-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-yahoo-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-yandex-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-yandex-search-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mcp360-youtube-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mcp360-youtube-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
